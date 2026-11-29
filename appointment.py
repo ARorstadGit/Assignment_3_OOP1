@@ -10,15 +10,18 @@ class Appointment:
         self.__appt_type = appt_type
 
     def __str__(self):
+        #shortning the names for readability
         name = self.__client_name
         fon_no = self.__client_phone
         appt_desc = self.get_appt_type_desc()
         wk_day = self.__day_of_week
 
+        #time logic for easier readability
         strt_time = self.__start_time_hour
         end_time = strt_time + 1
         time = f'{strt_time:02d}:00 - {end_time:02d}:00'
 
+        #i was struggling with .join() it wouldnt accept integers
         return f'{name} {fon_no} {wk_day} {time} {appt_desc}'
 
 
@@ -41,6 +44,7 @@ class Appointment:
         appt = self.__appt_type
         wk_day = self.__day_of_week
         strt_time = self.__start_time_hour
+        #set variables here for readability with the return formatted string
         return f'{name},{fon_no},{appt},{wk_day},{strt_time:02d}'
 
 
@@ -61,6 +65,7 @@ class Appointment:
         return self.__client_phone
 
     def get_appt_type_desc(self):
+        #translate appointment type code to text
         match self.__appt_type:
             case 0: description = 'Available'
             case 1: description = 'Mens Cut' 
@@ -79,6 +84,9 @@ class Appointment:
 
     def set_client_name(self, new_name):
         self.__client_name = new_name
+        '''adding a return here makes this 
+        both a setter and a getter removing 
+        the need to call the getter after updating'''
         return self.__client_name
 
     def set_client_phone(self, new_phone):
