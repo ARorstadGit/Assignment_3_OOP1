@@ -81,7 +81,6 @@ class Appointment:
 
 
     #---------- setters ----------
-
     def set_client_name(self, new_name):
         self.__client_name = new_name
         '''adding a return here makes this 
