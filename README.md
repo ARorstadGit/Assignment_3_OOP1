@@ -1,5 +1,5 @@
 # Classes
->*Assignment 3 OOP1*
+>*Assignment 3 CPRG-216-OOP1*
 
 ## part 1 appointment.py completed
 ### logic
