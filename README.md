@@ -1,5 +1,5 @@
-# Assignment 3 OOP1
->*Repo for group project Classes*
+# Classes
+>*Assignment 3 OOP1*
 
 ## part 1 appointment.py completed
 ### logic
