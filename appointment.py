@@ -9,8 +9,20 @@ class Appointment:
         self.__client_phone = client_phone
         self.__appt_type = appt_type
 
+    def __str__(self):
+        name = self.__client_name
+        fon_no = self.__client_phone
+        appt_desc = self.get_appt_type_desc()
+        wk_day = self.__day_of_week
+
+        strt_time = self.__start_time_hour
+        end_time = strt_time + 1
+        time = f'{strt_time:02d}:00 - {end_time:02d}:00'
+
+        return f'{name} {fon_no} {wk_day} {time} {appt_desc}'
 
 
+    #---------- logic ----------
     def schedule(self, client_name, client_phone, appt_type):
         self.__client_name = client_name
         self.__client_phone = client_phone
@@ -29,23 +41,7 @@ class Appointment:
         appt = self.__appt_type
         wk_day = self.__day_of_week
         strt_time = self.__start_time_hour
-
-        info = [name, fon_no, appt, wk_day, strt_time]
         return f'{name},{fon_no},{appt},{wk_day},{strt_time:02d}'
-
-    def __str__(self):
-        name = self.__client_name
-        fon_no = self.__client_phone
-        appt_desc = self.get_appt_type_desc()
-        wk_day = self.__day_of_week
-
-        strt_time = self.__start_time_hour
-        end_time = strt_time + 1
-
-        time = f'{strt_time:02d}:00 - {end_time:02d}:00'
-
-        return f'{name} {fon_no} {wk_day} {time} {appt_desc}'
-
 
 
     #---------- getters ----------
