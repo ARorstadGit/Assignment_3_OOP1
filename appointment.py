@@ -63,6 +63,9 @@ class Appointment:
 
     def get_client_phone(self):
         return self.__client_phone
+    
+    def get_end_time_hour(self):
+        return self.__start_time_hour + 1
 
     def get_appt_type_desc(self):
         #translate appointment type code to text
@@ -76,8 +79,6 @@ class Appointment:
 
         return description
 
-    def get_end_time_hour(self):
-        return self.__start_time_hour + 1
 
 
     #---------- setters ----------
