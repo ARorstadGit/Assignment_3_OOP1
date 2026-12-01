@@ -86,12 +86,9 @@ class Appointment:
         '''adding a return here makes this 
         both a setter and a getter removing 
         the need to call the getter after updating'''
-        return self.__client_name
 
     def set_client_phone(self, new_phone):
         self.__client_phone = new_phone
-        return self.__client_phone
 
     def set_appt_type(self, new_appt_type):
         self.__appt_type = new_appt_type
-        return self.__appt_type
